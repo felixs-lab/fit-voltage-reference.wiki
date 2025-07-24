@@ -6,3 +6,14 @@ Welcome to the fit-voltage-reference wiki!
 ### Power Supply
 
 * https://www.youtube.com/watch?v=_tm-bCd8GX8 - Active Ripple Filters for switch mode converters 
+
+### Voltage reference
+
+* LTZ1000
+* ADR1000
+* REF80
+* LM399
+
+## Know How
+
+* https://www.electronicdesign.com/technologies/analog/article/21804689/whats-all-this-ltz1000-stuff-anyway
