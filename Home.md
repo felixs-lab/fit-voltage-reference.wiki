@@ -6,6 +6,7 @@ Welcome to the fit-voltage-reference wiki!
 ### Power Supply
 
 * https://www.youtube.com/watch?v=_tm-bCd8GX8 - Active Ripple Filters for switch mode converters 
+* https://www.eevblog.com/forum/blog/eevblog-1116-the-capacitance-multiplier/
 
 ### Voltage reference
 
