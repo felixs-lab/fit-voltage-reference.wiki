@@ -8,6 +8,10 @@ Welcome to the fit-voltage-reference wiki!
 * https://www.youtube.com/watch?v=_tm-bCd8GX8 - Active Ripple Filters for switch mode converters 
 * https://www.eevblog.com/forum/blog/eevblog-1116-the-capacitance-multiplier/
 
+### Batteries
+
+* https://batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries
+
 ### Voltage reference
 
 * LTZ1000
